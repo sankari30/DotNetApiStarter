@@ -1,0 +1,11 @@
+C:\Users\venka\OneDrive\Desktop\Sankari-Work\DotNetTemplates\DotNetApiStarter\DotNetApiStarter\DotNetApiStarter.Domain\bin\Debug\net8.0\DotNetApiStarter.Domain.deps.json
+C:\Users\venka\OneDrive\Desktop\Sankari-Work\DotNetTemplates\DotNetApiStarter\DotNetApiStarter\DotNetApiStarter.Domain\bin\Debug\net8.0\DotNetApiStarter.Domain.dll
+C:\Users\venka\OneDrive\Desktop\Sankari-Work\DotNetTemplates\DotNetApiStarter\DotNetApiStarter\DotNetApiStarter.Domain\bin\Debug\net8.0\DotNetApiStarter.Domain.pdb
+C:\Users\venka\OneDrive\Desktop\Sankari-Work\DotNetTemplates\DotNetApiStarter\DotNetApiStarter\DotNetApiStarter.Domain\obj\Debug\net8.0\DotNetApiStarter.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\venka\OneDrive\Desktop\Sankari-Work\DotNetTemplates\DotNetApiStarter\DotNetApiStarter\DotNetApiStarter.Domain\obj\Debug\net8.0\DotNetApiStarter.Domain.AssemblyInfoInputs.cache
+C:\Users\venka\OneDrive\Desktop\Sankari-Work\DotNetTemplates\DotNetApiStarter\DotNetApiStarter\DotNetApiStarter.Domain\obj\Debug\net8.0\DotNetApiStarter.Domain.AssemblyInfo.cs
+C:\Users\venka\OneDrive\Desktop\Sankari-Work\DotNetTemplates\DotNetApiStarter\DotNetApiStarter\DotNetApiStarter.Domain\obj\Debug\net8.0\DotNetApiStarter.Domain.csproj.CoreCompileInputs.cache
+C:\Users\venka\OneDrive\Desktop\Sankari-Work\DotNetTemplates\DotNetApiStarter\DotNetApiStarter\DotNetApiStarter.Domain\obj\Debug\net8.0\DotNetApiStarter.Domain.dll
+C:\Users\venka\OneDrive\Desktop\Sankari-Work\DotNetTemplates\DotNetApiStarter\DotNetApiStarter\DotNetApiStarter.Domain\obj\Debug\net8.0\refint\DotNetApiStarter.Domain.dll
+C:\Users\venka\OneDrive\Desktop\Sankari-Work\DotNetTemplates\DotNetApiStarter\DotNetApiStarter\DotNetApiStarter.Domain\obj\Debug\net8.0\DotNetApiStarter.Domain.pdb
+C:\Users\venka\OneDrive\Desktop\Sankari-Work\DotNetTemplates\DotNetApiStarter\DotNetApiStarter\DotNetApiStarter.Domain\obj\Debug\net8.0\ref\DotNetApiStarter.Domain.dll

@@ -9,6 +9,7 @@ C:\Users\venka\OneDrive\Desktop\Sankari-Work\DotNetTemplates\DotNetApiStarter\Do
 C:\Users\venka\OneDrive\Desktop\Sankari-Work\DotNetTemplates\DotNetApiStarter\DotNetApiStarter\DotNetApiStarter.Infrastructure\obj\Debug\net8.0\DotNetApiStarter.Infrastructure.AssemblyInfoInputs.cache
 C:\Users\venka\OneDrive\Desktop\Sankari-Work\DotNetTemplates\DotNetApiStarter\DotNetApiStarter\DotNetApiStarter.Infrastructure\obj\Debug\net8.0\DotNetApiStarter.Infrastructure.AssemblyInfo.cs
 C:\Users\venka\OneDrive\Desktop\Sankari-Work\DotNetTemplates\DotNetApiStarter\DotNetApiStarter\DotNetApiStarter.Infrastructure\obj\Debug\net8.0\DotNetApiStarter.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\venka\OneDrive\Desktop\Sankari-Work\DotNetTemplates\DotNetApiStarter\DotNetApiStarter\DotNetApiStarter.Infrastructure\obj\Debug\net8.0\DotNetApiStarter.Infrastructure.sourcelink.json
 C:\Users\venka\OneDrive\Desktop\Sankari-Work\DotNetTemplates\DotNetApiStarter\DotNetApiStarter\DotNetApiStarter.Infrastructure\obj\Debug\net8.0\DotNetAp.1B9C6DE1.Up2Date
 C:\Users\venka\OneDrive\Desktop\Sankari-Work\DotNetTemplates\DotNetApiStarter\DotNetApiStarter\DotNetApiStarter.Infrastructure\obj\Debug\net8.0\DotNetApiStarter.Infrastructure.dll
 C:\Users\venka\OneDrive\Desktop\Sankari-Work\DotNetTemplates\DotNetApiStarter\DotNetApiStarter\DotNetApiStarter.Infrastructure\obj\Debug\net8.0\refint\DotNetApiStarter.Infrastructure.dll

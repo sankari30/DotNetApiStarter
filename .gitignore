@@ -1,1 +1,66 @@
-".vs/" 
+## Build artifacts
+bin/
+obj/
+
+## VS / Rider / Build tools
+.vs/
+.idea/
+*.user
+*.suo
+
+## Logs
+*.log
+logs/
+
+## Packages
+packages/
+*.nupkg
+*.snupkg
+
+## Temporary files
+*.tmp
+*.temp
+
+## Publish outputs
+publish/
+out/
+
+## Test results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+## Resharper
+_ReSharper.Caches/
+*.DotSettings.user
+
+## OS generated files
+.DS_Store
+Thumbs.db
+
+## User specific files
+*.userprefs
+
+## EF Core
+Migrations/
+
+## Configuration (if you want to exclude secrets)
+appsettings.Development.json
+appsettings.Local.json
+
+## Node (if UI is added later)
+node_modules/
+
+## Cache
+.cache/
+dist/
+
+## Rider
+.idea/
+
+## JetBrains Rider
+*.iml
+
+## Visual Studio Code
+.vscode/

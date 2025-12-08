@@ -1,0 +1,238 @@
+2025-12-05 12:18:09.450 +05:30 [INF] User profile is available. Using 'C:\Users\venka\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-12-05 12:18:10.798 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44374/swagger/index.html - null null
+2025-12-05 12:18:11.205 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-05 12:18:11.209 +05:30 [INF] Hosting environment: Development
+2025-12-05 12:18:11.212 +05:30 [INF] Content root path: C:\Users\venka\OneDrive\Desktop\Sankari-Work\DotNetTemplates\DotNetApiStarter\DotNetApiStarter\DotNetApiStarter.Api
+2025-12-05 12:18:13.149 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44374/swagger/index.html - 200 null text/html;charset=utf-8 2366.8596ms
+2025-12-05 12:18:13.236 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44374/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-05 12:18:13.239 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44374/_vs/browserLink - null null
+2025-12-05 12:18:13.315 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44374/_framework/aspnetcore-browser-refresh.js - 200 16525 application/javascript; charset=utf-8 49.5682ms
+2025-12-05 12:18:13.845 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44374/_vs/browserLink - 200 null text/javascript; charset=UTF-8 606.1702ms
+2025-12-05 12:18:16.991 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44374/swagger/v1/swagger.json - null null
+2025-12-05 12:18:17.019 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44374/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 27.4097ms
+2025-12-05 12:26:51.039 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Product'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-05 12:27:03.292 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Product'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-05 12:27:03.457 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Product'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-05 12:27:39.085 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Product'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-05 12:27:39.607 +05:30 [INF] Executed DbCommand (19ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-12-05 12:27:39.649 +05:30 [INF] Executed DbCommand (30ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2025-12-05 12:27:39.651 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-12-05 12:27:39.651 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2025-12-05 12:27:39.710 +05:30 [INF] Executed DbCommand (40ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2025-12-05 12:27:39.727 +05:30 [INF] Applying migration '20251205065703_productclass'.
+2025-12-05 12:27:40.902 +05:30 [INF] Executed DbCommand (1,017ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [Products] (
+    [Id] int NOT NULL IDENTITY,
+    [Name] nvarchar(max) NOT NULL,
+    [Price] decimal(18,2) NOT NULL,
+    [CreatedOn] datetime2 NOT NULL,
+    CONSTRAINT [PK_Products] PRIMARY KEY ([Id])
+);
+2025-12-05 12:27:40.955 +05:30 [INF] Executed DbCommand (52ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
+VALUES (N'20251205065703_productclass', N'8.0.4');
+2025-12-05 17:28:35.708 +05:30 [INF] User profile is available. Using 'C:\Users\venka\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-12-05 17:28:36.480 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44374/swagger/index.html - null null
+2025-12-05 17:28:36.681 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-05 17:28:36.681 +05:30 [INF] Hosting environment: Development
+2025-12-05 17:28:36.681 +05:30 [INF] Content root path: C:\Users\venka\OneDrive\Desktop\Sankari-Work\DotNetTemplates\DotNetApiStarter\DotNetApiStarter\DotNetApiStarter.Api
+2025-12-05 17:28:37.205 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44374/swagger/index.html - 200 null text/html;charset=utf-8 678.3165ms
+2025-12-05 17:28:37.269 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44374/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-05 17:28:37.273 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44374/_vs/browserLink - null null
+2025-12-05 17:28:37.280 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44374/_framework/aspnetcore-browser-refresh.js - 200 16525 application/javascript; charset=utf-8 10.4492ms
+2025-12-05 17:28:37.407 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44374/_vs/browserLink - 200 null text/javascript; charset=UTF-8 134.3056ms
+2025-12-05 17:28:38.022 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44374/swagger/v1/swagger.json - null null
+2025-12-05 17:28:38.044 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44374/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 21.7347ms
+2025-12-05 17:41:53.833 +05:30 [INF] Request starting HTTP/1.1 POST https://localhost:44374/api/auth/register - application/json 56
+2025-12-05 17:41:53.991 +05:30 [INF] ➡️ Incoming Request: POST /api/auth/register
+2025-12-05 17:41:53.997 +05:30 [INF] Executing endpoint 'DotNetApiStarter.Api.Controllers.AuthController.Register (DotNetApiStarter.Api)'
+2025-12-05 17:41:54.035 +05:30 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(DotNetApiStarter.Api.Models.RegisterRequest) on controller DotNetApiStarter.Api.Controllers.AuthController (DotNetApiStarter.Api).
+2025-12-05 17:41:54.866 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Product'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-05 17:41:55.890 +05:30 [ERR] Failed executing DbCommand (100ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[CreatedOn], [u].[PasswordHash], [u].[Role], [u].[Username]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2025-12-05 17:41:55.926 +05:30 [ERR] An exception occurred while iterating over the results of a query for context type 'DotNetApiStarter.Infrastructure.Database.AppDbContext'.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'CreatedOn'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+ClientConnectionId:7bf15560-df9a-4d5e-8c77-4160dfa64117
+Error Number:207,State:1,Class:16
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'CreatedOn'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+ClientConnectionId:7bf15560-df9a-4d5e-8c77-4160dfa64117
+Error Number:207,State:1,Class:16
+2025-12-05 17:41:56.207 +05:30 [INF] Executed action DotNetApiStarter.Api.Controllers.AuthController.Register (DotNetApiStarter.Api) in 2167.7567ms
+2025-12-05 17:41:56.208 +05:30 [INF] Executed endpoint 'DotNetApiStarter.Api.Controllers.AuthController.Register (DotNetApiStarter.Api)'
+2025-12-05 17:41:56.362 +05:30 [ERR] ❌ An unhandled exception occurred
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'CreatedOn'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at DotNetApiStarter.Infrastructure.Repositories.UserRepository.GetByUsernameAsync(String username) in C:\Users\venka\OneDrive\Desktop\Sankari-Work\DotNetTemplates\DotNetApiStarter\DotNetApiStarter\DotNetApiStarter.Infrastructure\Repositories\UserRepository.cs:line 20
+   at DotNetApiStarter.Application.Service.UserService.RegisterAsync(String username, String password, String role) in C:\Users\venka\OneDrive\Desktop\Sankari-Work\DotNetTemplates\DotNetApiStarter\DotNetApiStarter\DotNetApiStarter.Application\Service\UserService.cs:line 18
+   at DotNetApiStarter.Api.Controllers.AuthController.Register(RegisterRequest model) in C:\Users\venka\OneDrive\Desktop\Sankari-Work\DotNetTemplates\DotNetApiStarter\DotNetApiStarter\DotNetApiStarter.Api\Controllers\AuthController.cs:line 26
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at DotNetApiStarter.Api.Middleware.ExceptionMiddleware.InvokeAsync(HttpContext context) in C:\Users\venka\OneDrive\Desktop\Sankari-Work\DotNetTemplates\DotNetApiStarter\DotNetApiStarter\DotNetApiStarter.Api\Middleware\ExceptionMiddleware.cs:line 20
+ClientConnectionId:7bf15560-df9a-4d5e-8c77-4160dfa64117
+Error Number:207,State:1,Class:16
+2025-12-05 17:41:56.407 +05:30 [INF] ⬅️ Response: 500
+2025-12-05 17:41:56.416 +05:30 [INF] Request finished HTTP/1.1 POST https://localhost:44374/api/auth/register - 500 null application/json 2590.2164ms
+2025-12-05 17:42:46.435 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Product'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-05 17:42:46.619 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Product'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-05 17:42:58.159 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Product'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-05 17:42:58.834 +05:30 [INF] Executed DbCommand (21ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-12-05 17:42:58.869 +05:30 [INF] Executed DbCommand (19ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2025-12-05 17:42:58.874 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-12-05 17:42:58.876 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2025-12-05 17:42:58.948 +05:30 [INF] Executed DbCommand (39ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2025-12-05 17:42:58.970 +05:30 [INF] Applying migration '20251205121247_updateuserclass'.
+2025-12-05 17:42:59.066 +05:30 [INF] Executed DbCommand (46ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [Users] ADD [CreatedOn] datetime2 NOT NULL DEFAULT '0001-01-01T00:00:00.0000000';
+2025-12-05 17:42:59.078 +05:30 [INF] Executed DbCommand (12ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
+VALUES (N'20251205121247_updateuserclass', N'8.0.4');
+2025-12-05 17:43:26.594 +05:30 [INF] User profile is available. Using 'C:\Users\venka\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-12-05 17:43:27.062 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44374/swagger/index.html - null null
+2025-12-05 17:43:27.377 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-05 17:43:27.377 +05:30 [INF] Hosting environment: Development
+2025-12-05 17:43:27.378 +05:30 [INF] Content root path: C:\Users\venka\OneDrive\Desktop\Sankari-Work\DotNetTemplates\DotNetApiStarter\DotNetApiStarter\DotNetApiStarter.Api
+2025-12-05 17:43:27.468 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44374/swagger/index.html - 200 null text/html;charset=utf-8 415.115ms
+2025-12-05 17:43:27.495 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44374/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-05 17:43:27.496 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44374/_vs/browserLink - null null
+2025-12-05 17:43:27.502 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44374/_framework/aspnetcore-browser-refresh.js - 200 16525 application/javascript; charset=utf-8 6.8751ms
+2025-12-05 17:43:27.563 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44374/_vs/browserLink - 200 null text/javascript; charset=UTF-8 66.89ms
+2025-12-05 17:43:27.826 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44374/swagger/v1/swagger.json - null null
+2025-12-05 17:43:27.842 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44374/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 16.5202ms
+2025-12-05 17:43:38.822 +05:30 [INF] Request starting HTTP/1.1 POST https://localhost:44374/api/auth/register - application/json 56
+2025-12-05 17:43:39.005 +05:30 [INF] ➡️ Incoming Request: POST /api/auth/register
+2025-12-05 17:43:39.018 +05:30 [INF] Executing endpoint 'DotNetApiStarter.Api.Controllers.AuthController.Register (DotNetApiStarter.Api)'
+2025-12-05 17:43:39.084 +05:30 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(DotNetApiStarter.Api.Models.RegisterRequest) on controller DotNetApiStarter.Api.Controllers.AuthController (DotNetApiStarter.Api).
+2025-12-05 17:43:40.484 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Product'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-05 17:43:41.810 +05:30 [INF] Executed DbCommand (103ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[CreatedOn], [u].[PasswordHash], [u].[Role], [u].[Username]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2025-12-05 17:43:42.653 +05:30 [INF] Executed DbCommand (25ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Users] ([CreatedOn], [PasswordHash], [Role], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3);
+2025-12-05 17:43:42.690 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-12-05 17:43:42.703 +05:30 [INF] Executed action DotNetApiStarter.Api.Controllers.AuthController.Register (DotNetApiStarter.Api) in 3615.4272ms
+2025-12-05 17:43:42.704 +05:30 [INF] Executed endpoint 'DotNetApiStarter.Api.Controllers.AuthController.Register (DotNetApiStarter.Api)'
+2025-12-05 17:43:42.704 +05:30 [INF] ⬅️ Response: 200
+2025-12-05 17:43:42.714 +05:30 [INF] Request finished HTTP/1.1 POST https://localhost:44374/api/auth/register - 200 null application/json; charset=utf-8 3892.7464ms
+2025-12-05 17:44:04.515 +05:30 [INF] Request starting HTTP/1.1 POST https://localhost:44374/api/auth/login - application/json 56
+2025-12-05 17:44:04.519 +05:30 [INF] ➡️ Incoming Request: POST /api/auth/login
+2025-12-05 17:44:04.524 +05:30 [INF] Executing endpoint 'DotNetApiStarter.Api.Controllers.AuthController.Login (DotNetApiStarter.Api)'
+2025-12-05 17:44:04.532 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(DotNetApiStarter.Api.Models.LoginRequest) on controller DotNetApiStarter.Api.Controllers.AuthController (DotNetApiStarter.Api).
+2025-12-05 17:44:04.626 +05:30 [INF] Executed DbCommand (31ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[CreatedOn], [u].[PasswordHash], [u].[Role], [u].[Username]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2025-12-05 17:44:04.968 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-12-05 17:44:04.971 +05:30 [INF] Executed action DotNetApiStarter.Api.Controllers.AuthController.Login (DotNetApiStarter.Api) in 438.4445ms
+2025-12-05 17:44:04.971 +05:30 [INF] Executed endpoint 'DotNetApiStarter.Api.Controllers.AuthController.Login (DotNetApiStarter.Api)'
+2025-12-05 17:44:04.971 +05:30 [INF] ⬅️ Response: 200
+2025-12-05 17:44:04.972 +05:30 [INF] Request finished HTTP/1.1 POST https://localhost:44374/api/auth/login - 200 null application/json; charset=utf-8 456.6311ms
+2025-12-05 17:46:08.566 +05:30 [INF] Request starting HTTP/1.1 GET https://localhost:44374/api/product - null null
+2025-12-05 17:46:08.641 +05:30 [INF] ➡️ Incoming Request: GET /api/product
+2025-12-05 17:46:08.642 +05:30 [INF] Executing endpoint 'DotNetApiStarter.Api.Controllers.ProductController.GetAll (DotNetApiStarter.Api)'
+2025-12-05 17:46:08.646 +05:30 [INF] Route matched with {action = "GetAll", controller = "Product"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller DotNetApiStarter.Api.Controllers.ProductController (DotNetApiStarter.Api).
+2025-12-05 17:46:08.702 +05:30 [INF] Executed DbCommand (12ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[Id], [p].[CreatedOn], [p].[Name], [p].[Price]
+FROM [Products] AS [p]
+2025-12-05 17:46:08.704 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[DotNetApiStarter.Domain.Entities.Product, DotNetApiStarter.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-12-05 17:46:08.712 +05:30 [INF] Executed action DotNetApiStarter.Api.Controllers.ProductController.GetAll (DotNetApiStarter.Api) in 65.625ms
+2025-12-05 17:46:08.712 +05:30 [INF] Executed endpoint 'DotNetApiStarter.Api.Controllers.ProductController.GetAll (DotNetApiStarter.Api)'
+2025-12-05 17:46:08.712 +05:30 [INF] ⬅️ Response: 200
+2025-12-05 17:46:08.713 +05:30 [INF] Request finished HTTP/1.1 GET https://localhost:44374/api/product - 200 null application/json; charset=utf-8 147.7376ms
+2025-12-05 18:41:32.973 +05:30 [INF] User profile is available. Using 'C:\Users\venka\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-12-05 18:41:33.505 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44374/swagger/index.html - null null
+2025-12-05 18:41:33.672 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-05 18:41:33.672 +05:30 [INF] Hosting environment: Development
+2025-12-05 18:41:33.673 +05:30 [INF] Content root path: C:\Users\venka\OneDrive\Desktop\Sankari-Work\DotNetTemplates\DotNetApiStarter\DotNetApiStarter\DotNetApiStarter.Api
+2025-12-05 18:41:33.920 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44374/swagger/index.html - 200 null text/html;charset=utf-8 431.7068ms
+2025-12-05 18:41:33.952 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44374/_vs/browserLink - null null
+2025-12-05 18:41:33.952 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44374/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-05 18:41:33.969 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44374/_framework/aspnetcore-browser-refresh.js - 200 16525 application/javascript; charset=utf-8 8.0881ms
+2025-12-05 18:41:34.028 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44374/_vs/browserLink - 200 null text/javascript; charset=UTF-8 89.5495ms
+2025-12-05 18:41:34.103 +05:30 [INF] Request starting HTTP/2 GET https://localhost:44374/swagger/v1/swagger.json - null null
+2025-12-05 18:41:34.116 +05:30 [INF] Request finished HTTP/2 GET https://localhost:44374/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 13.1419ms
+2025-12-05 18:41:39.156 +05:30 [INF] Request starting HTTP/1.1 POST https://localhost:44374/api/auth/register - application/json 62
+2025-12-05 18:41:39.303 +05:30 [INF] ➡️ Incoming Request: POST /api/auth/register
+2025-12-05 18:41:39.308 +05:30 [INF] Executing endpoint 'DotNetApiStarter.Api.Controllers.AuthController.Register (DotNetApiStarter.Api)'
+2025-12-05 18:41:39.347 +05:30 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(DotNetApiStarter.Api.Models.RegisterRequest) on controller DotNetApiStarter.Api.Controllers.AuthController (DotNetApiStarter.Api).
+2025-12-05 18:41:40.587 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Product'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-12-05 18:41:42.160 +05:30 [INF] Executed DbCommand (146ms) [Parameters=[@__username_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[CreatedOn], [u].[PasswordHash], [u].[Role], [u].[Username]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2025-12-05 18:41:43.190 +05:30 [INF] Executed DbCommand (157ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Users] ([CreatedOn], [PasswordHash], [Role], [Username])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3);
+2025-12-05 18:41:43.238 +05:30 [INF] Executing OkObjectResult, writing value of type 'DotNetApiStarter.Api.Models.Common.ApiResponse`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-12-05 18:41:43.249 +05:30 [INF] Executed action DotNetApiStarter.Api.Controllers.AuthController.Register (DotNetApiStarter.Api) in 3897.0457ms
+2025-12-05 18:41:43.250 +05:30 [INF] Executed endpoint 'DotNetApiStarter.Api.Controllers.AuthController.Register (DotNetApiStarter.Api)'
+2025-12-05 18:41:43.251 +05:30 [INF] ⬅️ Response: 200
+2025-12-05 18:41:43.262 +05:30 [INF] Request finished HTTP/1.1 POST https://localhost:44374/api/auth/register - 200 null application/json; charset=utf-8 4106.7767ms
